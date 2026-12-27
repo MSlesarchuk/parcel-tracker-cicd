@@ -42,5 +42,5 @@ env:
 ```yaml
 # Использую GitHub Container Registry, т.к. Docker Hub недоступен
 ```
-
+Docker Hub: https://hub.docker.com/r/marislesarchuk/parcel-tracker
 
